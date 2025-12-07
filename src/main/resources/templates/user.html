@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras-springsecurity6">
+<head>
+    <meta charset="UTF-8">
+    <title>Liste des Utilisateurs</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+
+<body>
+
+<div class="user-container">
+
+    <h1>Liste des Utilisateurs</h1>
+
+    <!-- Div séparé : info utilisateur -->
+    <div class="user-info">
+         Connecté en tant que :
+        <strong th:text="${#authentication.name}"></strong>
+    </div>
+
+    <!-- Div séparé : bouton déconnexion -->
+    <div class="logout-box">
+        <form th:action="@{/logout}" method="post">
+            <button type="submit" class="logout-btn-red">Déconnexion</button>
+        </form>
+    </div>
+
+    <!-- Message déconnexion -->
+    <div th:if="${param.logout}" class="success-message">
+        Vous avez été déconnecté avec succès
+    </div>
+
+    <!-- Message erreur -->
+    <div th:if="${error}" class="error-message">
+        <span th:text="${error}"></span>
+    </div>
+
+    <!-- Bouton Ajouter un utilisateur -->
+    <div sec:authorize="hasRole('ADMIN')">
+        <a th:href="@{/user/ajouter}" class="btn-add">➕ Ajouter un utilisateur</a>
+    </div>
+
+    <br>
+
+    <!-- Tableau des utilisateurs -->
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nom</th>
+            <th>Email</th>
+            <th>Rôle</th>
+            <th sec:authorize="hasRole('ADMIN')">Actions</th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <tr th:each="user : ${users}">
+            <td th:text="${user.id}"></td>
+            <td th:text="${user.nom}"></td>
+            <td th:text="${user.email}"></td>
+            <td th:text="${user.role}"></td>
+
+            <td sec:authorize="hasRole('ADMIN')">
+                <form th:action="@{/user/supprimer/{id}(id=${user.id})}" method="get" style="display:inline;">
+                    <button type="submit" class="btn-delete">🗑️ Supprimer</button>
+                </form>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+
+</div>
+
+</body>
+</html>

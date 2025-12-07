@@ -1,0 +1,322 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========== LOGIN ========== */
+body.login-body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #edf4ed 0%, #d8e2d8 100%);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-container {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-container h1 {
+    color: #4a5568;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.login-container .error-message {
+    color: #e53e3e;
+    background: #fed7d7;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border: 1px solid #feb2b2;
+}
+
+.login-container .success-message {
+    color: #38a169;
+    background: #c6f6d5;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border: 1px solid #9ae6b4;
+}
+
+.login-form .form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.login-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #72df76 0%, #4CAF50 100%);
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* ========== PAGE USER ========== */
+body:not(.login-body) {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px;
+    background: linear-gradient(135deg, #edf4ed 0%, #d8e2d8 100%);
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+}
+
+/* TITRE */
+h1 {
+    font-size: 2.3em;
+    color: #2d3748;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* INFO UTILISATEUR */
+.user-info {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* BOUTONS */
+a, .btn-add {
+    display: inline-block;
+    background-color: #4CAF50;
+    color: white !important;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.logout-btn {
+    background-color: #e53e3e;
+    padding: 8px 14px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background: #f7fafc;
+    color: #2d3748;
+}
+
+.btn-delete {
+    background-color: #e53e3e !important;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+/* ========== STYLES SPÉCIFIQUES POUR USER2 (formulaire) ========== */
+
+/* Container pour user2 */
+.container {
+    width: 90%;
+    max-width: 500px;
+    align-items: center;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    margin-top: 20px;
+}
+
+/* Formulaire user2 */
+.user2-form {
+    width: 100%;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    margin-top: 20px;
+}
+
+.user2-form .form-group {
+    margin-bottom: 20px;
+}
+
+.user2-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.user2-form input[type="text"],
+.user2-form input[type="email"],
+.user2-form input[type="password"],
+.user2-form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+    background-color: #fff;
+}
+
+.user2-form input[type="text"]:focus,
+.user2-form input[type="email"]:focus,
+.user2-form input[type="password"]:focus,
+.user2-form select:focus {
+    border-color: #a8c0ff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(168, 192, 255, 0.1);
+}
+
+/* Bouton user2 */
+.user2-btn {
+    background: linear-gradient(135deg, #72df76 0%, #4CAF50 100%);
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 5px;
+    width: 100%;
+}
+
+.user2-btn:hover {
+    background: linear-gradient(135deg, #72df76 0%, #4CAF50 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(90, 103, 216, 0.3);
+}
+
+/* Lien retour user2 */
+.return-link {
+    display: inline-block;
+    background: linear-gradient(135deg, #718096 0%, #4a5568 100%);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 15px;
+    text-align: center;
+}
+
+.return-link:hover {
+    background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(113, 128, 150, 0.3);
+}
+
+/* ========== STYLE SPÉCIFIQUE À user.html ========== */
+
+.user-container {
+    width: 90%;
+    max-width: 1100px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Style du bouton Ajouter */
+.btn-add {
+    background-color: #4CAF50;
+    padding: 12px 20px;
+    color: white !important;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Style du bouton de déconnexion (même style + rouge) */
+.logout-btn-red {
+    background-color: #e53e3e !important;
+    padding: 12px 20px;
+    color: white !important;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+.logout-box {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.logout-btn-red {
+    background-color: #e74c3c;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6Lpx;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logout-btn-red:hover {
+    background-color: #c0392b;
+}
+.logout-box {
+    position: absolute;
+    top: 90px;    /* distance depuis le haut du conteneur */
+    right: 100px;  /* distance depuis la droite du conteneur */
+    text-align: right; /* pour s’assurer que le contenu du div reste à droite */
+}
